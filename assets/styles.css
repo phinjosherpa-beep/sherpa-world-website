@@ -259,3 +259,43 @@ a.get-app-badge:focus-visible{outline:3px solid var(--gold);outline-offset:4px;b
 .detail-art-shot .gallery-trigger::after{content:"";position:absolute;right:2px;bottom:14px;width:34px;height:34px;border-radius:50%;background:#12334b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23d7b77b' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='M15.5 15.5L21 21M10.5 7.5v6M7.5 10.5h6'/%3E%3C/svg%3E") center/20px 20px no-repeat;border:1px solid rgba(215,183,123,.6);box-shadow:0 6px 14px rgba(10,37,56,.3);pointer-events:none;transition:transform .2s ease,background-color .2s ease}
 .detail-art-shot .gallery-trigger:hover::after,.detail-art-shot .gallery-trigger:focus-visible::after{transform:scale(1.1);background-color:#0a2538}
 @media(max-width:700px){.detail-art-shot .gallery-trigger::after{width:32px;height:32px;bottom:12px}}
+
+/* Smart Card section (its own section, linked from the menu) */
+.smartcard-section{background:#fff}
+.smartcard-intro{display:grid;grid-template-columns:200px minmax(0,1fr);gap:56px;align-items:center}
+.smartcard-visual img{display:block;width:200px;max-width:100%;height:auto;border-radius:20px;box-shadow:0 18px 44px rgba(10,37,56,.25)}
+.smartcard-copy h2{font:500 clamp(30px,3.6vw,44px)/1.15 var(--serif);letter-spacing:-.035em;color:var(--navy);margin:8px 0 22px}
+.smartcard-copy p:not(.eyebrow){max-width:62ch;margin:0 0 16px;color:#56666d;font-size:16px;line-height:1.75}
+.smartcard-copy p:last-child{margin-bottom:0}
+.smartcard-compare{margin-top:56px;padding:34px 36px 38px;background:#f4f0e7;border:1px solid var(--line);border-radius:var(--radius)}
+.smartcard-compare h3{font:500 28px/1.2 var(--serif);letter-spacing:-.02em;color:var(--navy);margin:0 0 10px}
+.compare-note{margin:0 0 24px;max-width:62ch;color:#56666d;font-size:16px;line-height:1.7}
+.compare-table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.6;color:#33444c}
+.compare-table th,.compare-table td{text-align:left;vertical-align:top;padding:14px 18px 14px 0;border-top:1px solid rgba(18,51,75,.16)}
+.compare-table thead th{font:700 13px var(--display);letter-spacing:.04em;color:var(--navy);border-top:0;padding-bottom:12px}
+.compare-table thead th:last-child{color:#735b34}
+.compare-table tbody th{width:19%;font:700 11px var(--display);letter-spacing:.14em;text-transform:uppercase;color:#735b34;padding-top:17px}
+.compare-table td:last-child{font-weight:600;color:var(--navy)}
+.compare-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.button-outline-dark{background:transparent;color:var(--navy);border:1px solid var(--navy)}
+.button-outline-dark:hover{background:rgba(18,51,75,.08)}
+@media(max-width:800px){
+  .smartcard-intro{grid-template-columns:1fr;gap:28px}
+  .smartcard-visual img{width:150px}
+  .smartcard-compare{padding:26px 20px 28px;margin-top:40px}
+  .compare-table,.compare-table tbody,.compare-table tr,.compare-table th,.compare-table td{display:block;width:auto}
+  .compare-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .compare-table tr{padding:14px 0;border-top:1px solid rgba(18,51,75,.16)}
+  .compare-table th,.compare-table td{border:0;padding:0}
+  .compare-table tbody th{width:auto;margin-bottom:8px}
+  .compare-table td{padding:4px 0 0}
+  .compare-table td::before{content:attr(data-label);display:block;font:700 12px var(--display);letter-spacing:.04em;color:#735b34}
+  .compare-actions .button{width:100%}
+}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.compare-actions .button{margin-top:0}
+
+/* Contact: Smart Card enquiry note */
+.contact-details .contact-smartcard{flex:1 1 100%;padding-bottom:24px;border-bottom:1px solid rgba(18,51,75,.14)}
+#contact .page-hero .contact-smartcard p{margin:0;max-width:60ch;font-size:16px;line-height:1.65;color:var(--navy)}
+@media(max-width:700px){#contact .page-hero .contact-smartcard p{font-size:15px}.contact-details .contact-smartcard{padding-bottom:18px}}
